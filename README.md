@@ -1,12 +1,13 @@
-# Torres do Reino 1.0.0
+# Torres do Reino 2.0.0
 
-Este branch publica só o build estático do jogo **Torres do Reino**, versão 1.0.0, a primeira versão pública. O build foi gerado em 2026-11-12 a partir do commit `74cd1b4` do repositório de desenvolvimento. O verificador de publicação aprovou o build: sem marcador de teste, sem URL de terceiros, sem source map, com CSP, toda mídia com a linha de licença, avisos das licenças do código de terceiros (`LICENCAS-TERCEIROS.txt`), e manifesto, ícones e service worker conferidos.
+Este branch publica só o build estático do jogo **Torres do Reino**, versão 2.0.0. O build foi gerado em 2026-12-10 a partir do commit `0cd88571` do repositório de desenvolvimento. O verificador de publicação aprovou o build: sem marcador de teste, sem URL de terceiros, sem source map, com CSP, toda mídia com a linha de licença, avisos das licenças do código de terceiros (`LICENCAS-TERCEIROS.txt`), e manifesto, ícones e service worker conferidos.
 
 Jogue em https://paineis-gerenciais.github.io/torres-do-reino/
 
-- Defesa de torres medieval: 1 mapa, 5 torres com 2 melhorias cada, 20 ondas com chefe nas ondas 10 e 20, velocidades 1×, 2× e 3×. Dados fictícios.
-- Placar dos 10 melhores, guardado só neste aparelho. Nada é enviado a servidor nenhum.
+- Defesa de torres medieval com quatro modos: campanha de 16 mapas com história, sobrevivência, desafios e o clássico da primeira versão. Dados fictícios.
+- 5 torres com 2 melhorias e 2 especializações cada, inimigos novos e um chefe no fim da campanha; velocidades 1×, 2× e 3×.
+- Progresso, placar e partidas salvas guardados só neste aparelho. Nada é enviado a servidor nenhum; "Guardar ou restaurar" transforma o progresso num texto que você mesmo copia.
 - Instalável e jogável sem internet depois da primeira abertura; o aviso de versão nova só aparece fora da partida.
-- Joga-se por toque, mouse ou teclado.
-- Arte CC0 de Kenney (Tiny Dungeon e Tiny Town), com adaptações, e capa e ícone cedidos pelo autor do jogo. Os créditos estão na tela "Sobre".
+- Joga-se por toque, mouse ou teclado, no celular em pé ou deitado e no computador.
+- Arte criada pelo autor do jogo, com ferramenta de IA; os créditos estão na tela "Sobre".
 - Sem som nesta versão.
