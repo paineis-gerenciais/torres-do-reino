@@ -1,6 +1,6 @@
-# Torres do Reino 2.0.0
+# Torres do Reino 2.0.1
 
-Este branch publica só o build estático do jogo **Torres do Reino**, versão 2.0.0. O build foi gerado em 2026-12-10 a partir do commit `0cd88571` do repositório de desenvolvimento. O verificador de publicação aprovou o build: sem marcador de teste, sem URL de terceiros, sem source map, com CSP, toda mídia com a linha de licença, avisos das licenças do código de terceiros (`LICENCAS-TERCEIROS.txt`), e manifesto, ícones e service worker conferidos.
+Este branch publica só o build estático do jogo **Torres do Reino**, versão 2.0.1. O build foi gerado em 2026-12-10 a partir do commit `0cd88571` do repositório de desenvolvimento. O verificador de publicação aprovou o build: sem marcador de teste, sem URL de terceiros, sem source map, com CSP, toda mídia com a linha de licença, avisos das licenças do código de terceiros (`LICENCAS-TERCEIROS.txt`), e manifesto, ícones e service worker conferidos.
 
 Jogue em https://paineis-gerenciais.github.io/torres-do-reino/
 
